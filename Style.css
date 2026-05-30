@@ -1,0 +1,38 @@
+body {
+    background-color:beige;
+    font-family: comic, sans-serif;
+}
+
+.fact-file {
+    background-color: rgb(225, 164, 164);
+    color: darkslateblue;
+    width: 400px;
+    border: 2px solid black;
+    padding: 20px;
+    border: 5px solid rgba(51, 79, 162, 0.4);
+    margin:2cqmax;
+}
+
+.animal-name {
+    color:rgb(233, 37, 34);
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.detail {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: rgb(94, 73, 226);
+    text-align: left;
+    font-weight: bold;
+}
+
+.cool-fact {
+    font-size: 16px;
+    font-style: italic;
+    color: rgb(244, 96, 22);
+    text-align: center;
+}
+
